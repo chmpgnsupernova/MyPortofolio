@@ -15,17 +15,19 @@ export function Projects() {
         {projects.items.map((item) => (
           <li key={item.title}>
             <Reveal className="grid gap-4 sm:grid-cols-8 sm:gap-6">
-              <img
-                src={item.thumbnail.src}
-                alt={item.thumbnail.alt}
-                width={item.thumbnail.width}
-                height={item.thumbnail.height}
-                loading="lazy"
-                decoding="async"
-                className="order-2 aspect-[16/10] w-full max-w-60 rounded-btn border border-hairline object-cover sm:order-1 sm:col-span-2 sm:mt-1"
-              />
+              {item.thumbnail && (
+                <img
+                  src={item.thumbnail.src}
+                  alt={item.thumbnail.alt}
+                  width={item.thumbnail.width}
+                  height={item.thumbnail.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="order-2 aspect-[16/10] w-full max-w-60 rounded-btn border border-hairline object-cover sm:order-1 sm:col-span-2 sm:mt-1"
+                />
+              )}
 
-              <div className="order-1 sm:order-2 sm:col-span-6">
+              <div className="order-1 sm:order-2 sm:col-span-6 sm:col-start-3">
                 <h3 className="text-lead text-text-hi">{item.title}</h3>
                 <p className="text-caption text-text-mute">{item.year}</p>
                 <p className="mt-3 text-caption text-text">{item.description}</p>
