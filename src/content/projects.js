@@ -13,6 +13,22 @@ export const projects = {
   eyebrow: "Projects",
 
   items: [
+    // Proyek berjalan: repo private dan belum ada gambar, jadi tanpa
+    // thumbnail dan tanpa tautan. Status dicek 1 Des 2026.
+    {
+      title: "Design Vault",
+      stack: "Next.js · TypeScript · PostgreSQL · Drizzle",
+      year: "Oct 2026 – Present · In progress",
+      description:
+        "Solo project built with Claude Code: a private web app for storing SVGs by project, with SVG sanitization, archive export and import, automated unit, integration, and end-to-end tests, and CI.",
+    },
+    {
+      title: "Contract Tracker",
+      stack: "Figma · BPMN",
+      year: "Nov 2026 – Present · Design phase",
+      description:
+        "Solo portfolio project developed with Claude, using fictional data: specification and BPMN process models for a contract management tool, with role-based UI screens in progress in Figma.",
+    },
     {
       title: "ByBrandy Website (Admin Panel)",
       thumbnail: {
